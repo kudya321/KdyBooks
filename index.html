@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KdyBooks - Toko Buku Premium Online</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER SEMANTIK -->
+    <!-- HEADER DENGAN HAMBURGER MENU -->
+<header>
+    <nav class="container">
+        <div class="logo">KdyBooks</div>
+        <button class="hamburger" id="hamburgerBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#products">Produk</a></li>
+            <li><a href="#dynamic">Koleksi</a></li>
+            <li><a href="#order">Pesan</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <!-- MAIN SEMANTIK -->
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+    <div class="container">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <div class="badge-dot"></div>
+                    Toko Buku Premium Online
+                </div>
+                <h1 class="hero-title">
+                    Temukan Buku
+                    <span>Terbaik Untukmu</span>
+                </h1>
+                <p class="hero-desc">
+                    Koleksi buku langka dan edisi terbatas dengan kualitas terbaik. Pengalaman membaca yang mewah, dikirim langsung ke pintumu.
+                </p>
+                <div class="hero-btns">
+                    <a href="#products" class="btn-hero-primary">Jelajahi Koleksi</a>
+                    <a href="#order" class="btn-hero-outline">Pesan Sekarang</a>
+                </div>
+                <div class="hero-stats">
+                    <div>
+                        <div class="stat-num">200+</div>
+                        <div class="stat-label">Judul Buku</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">1.2k</div>
+                        <div class="stat-label">Pelanggan</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">4.9★</div>
+                        <div class="stat-label">Rating</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="book-stack">
+                    <div class="book-cover b1">
+                        <div class="book-line"></div>
+                        <div class="book-line2"></div>
+                        <div class="book-title-mini">Literasi Digital</div>
+                    </div>
+                    <div class="book-cover b2">
+                        <div class="book-line"></div>
+                        <div class="book-line2"></div>
+                        <div class="book-title-mini">Anchored</div>
+                    </div>
+                    <div class="book-cover b3">
+                        <div class="book-line"></div>
+                        <div class="book-line2"></div>
+                        <div class="book-title-mini">Spoken English</div>
+                    </div>
+                    <div class="floating-badge fb1">✦ Baru Tiba</div>
+                    <div class="floating-badge fb2">★ Best Seller</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- PRODUCTS SECTION - FLEXBOX -->
+        <section class="products-section" id="products">
+            <div class="container">
+                <h2 class="section-title">Buku Unggulan</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/1.jpg" alt="Pride and Prejudice">
+                        </div>
+                        <h3 class="product-title">Komunikasi dan Literasi Digital</h3>
+                        <div class="product-price">Rp 128.000</div>
+                        <button class="btn">Beli Sekarang</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/2.jpg" alt="The Great Gatsby">
+                        </div>
+                        <h3 class="product-title">Pendidikan Etika, Teknologi, dan Literasi Digital</h3>
+                        <div class="product-price">Rp 55.000</div>
+                        <button class="btn">Beli Sekarang</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/3.jpg" alt="1984">
+                        </div>
+                        <h3 class="product-title">Spoken English</h3>
+                        <div class="product-price">Rp 150.000</div>
+                        <button class="btn">Beli Sekarang</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/4.jpg" alt="Dune">
+                        </div>
+                        <h3 class="product-title">Anchored</h3>
+                        <div class="product-price">Rp 250.000</div>
+                        <button class="btn">Beli Sekarang</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/5.jpg" alt="The Alchemist">
+                        </div>
+                        <h3 class="product-title">Tak Bernyawa</h3>
+                        <div class="product-price">Rp 85.000</div>
+                        <button class="btn">Beli Sekarang</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/6.jpg" alt="Sapiens">
+                        </div>
+                        <h3 class="product-title">Tak Berujung KUA</h3>
+                        <div class="product-price">Rp 90.000</div>
+                        <button class="btn">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DYNAMIC BOOKS SECTION -->
+        <section class="dynamic-books" id="dynamic">
+            <div class="container">
+                <h2 class="section-title">Koleksi Dinamis</h2>
+                <div class="dynamic-controls">
+                    <input type="text" id="bookTitle" placeholder="Judul Buku Baru">
+                    <input type="number" id="bookPrice" placeholder="Harga (Rp)" min="0">
+                    <button class="btn" onclick="addBook()">Tambah Buku</button>
+                    <button class="btn" onclick="clearBooks()" style="background: #ff6b6b;">Hapus Semua</button>
+                </div>
+                <div class="products-grid" id="dynamicBooksContainer">
+                    <!-- Buku akan ditampilkan secara dinamis di sini -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ORDER FORM SECTION -->
+        <section class="order-form-section" id="order">
+            <div class="container">
+                <h2 class="form-title">Form Pemesanan Buku</h2>
+                <form id="orderForm" novalidate>
+                    <div class="form-group">
+                        <label for="customerName">Nama Lengkap *</label>
+                        <input type="text" id="customerName" name="customerName" required>
+                        <div class="error-message" id="nameError">Nama tidak boleh kosong</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                        <div class="error-message" id="emailError">Format email tidak valid</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">No. Telepon *</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{10,13}" required>
+                        <div class="error-message" id="phoneError">No. telepon harus angka positif (10-13 digit)</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookSelect">Pilih Buku *</label>
+                        <select id="bookSelect" name="bookSelect" required>
+                            <option value="">-- Pilih Buku --</option>
+                            <option value="pride">Komunikasi dan Literasi Digital - Rp 128.000</option>
+                            <option value="gatsby">Pendidikan Etika, Teknologi, dan Literasi Digital - Rp 55.000</option>
+                            <option value="1984">Spoken English - Rp 150.000</option>
+                            <option value="dune">Anchored - Rp 250.000</option>
+                            <option value="alchemist">Tak Bernyawa - Rp 85.000</option>
+                            <option value="alchemist">Tak Berujung KUA - Rp 90.000</option>
+                            <option value="dune">Bila Cinta di Khianati Keluarga - Rp 85.000</option>
+                            <option value="dune">Cantik Itu Luka - Rp 95.000</option>
+                            <option value="dune">Seporsi Mie Ayam Sebelum Mati - Rp 180.000</option>
+                        </select>
+                        <div class="error-message" id="bookError">Silakan pilih buku</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Metode Pembayaran *</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="payment" value="transfer" required> Transfer Bank</label>
+                            <label><input type="radio" name="payment" value="cod"> Bayar di Tempat</label>
+                            <label><input type="radio" name="payment" value="ewallet"> E-Wallet</label>
+                        </div>
+                        <div class="error-message" id="paymentError">Pilih metode pembayaran</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Kirim ke *</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="delivery" value="express"> Pengiriman Express (+Rp 50.000)</label>
+                            <label><input type="checkbox" name="delivery" value="standard"> Pengiriman Standar (Gratis)</label>
+                        </div>
+                        <div class="error-message" id="deliveryError">Pilih minimal satu opsi pengiriman</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Alamat Pengiriman *</label>
+                        <textarea id="address" name="address" rows="4" required></textarea>
+                        <div class="error-message" id="addressError">Alamat tidak boleh kosong</div>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%; font-size: 1.2rem; padding: 15px;">Pesan Sekarang</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER SEMANTIK -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 KdyBooks. Toko Buku Premium Online. All Rights Reserved.</p>
+            <p><i class="fas fa-envelope"></i> kudyawati8@gmail.com | <i class="fas fa-phone"></i> +62 85788348112</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
